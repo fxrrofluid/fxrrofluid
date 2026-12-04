@@ -1,12 +1,13 @@
                          ❗❗I hate people who ship Miku x Teto, I also hate people who talk about -❗❗
                                  ❗❗- Cannibals having Feedism kinks, GET AWAY FROM ME.❗❗
+                             ❗❗I hate people that ship Male!V x Judy (She don't want you.)❗❗
                                                    ⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
 <p align="center">
-  <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/4824c038-e7b5-43bc-8963-0b5d8058e871" />
+  <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7444cc4-6c81-4976-a5e9-ef2aa940895d" />
 </p>
 
                                                    ⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
-                                  ❝ I want to slit your throat and eat you till I get sick ! ❞
+                               ❝ I really want to stay at your house, and I hope it works out. ❞
                                                           ⊱·✶·⊰
                         *Sick of Butcher's Vanity ? Listen to; Nectarine (Stone Heart) from ChulipPetals*
                                 *Or, Lemonade from worzy ! Anything but fucking CakeGirl.*
